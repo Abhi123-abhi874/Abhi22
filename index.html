@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Profile - Premium UI</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 40px;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #e8fdf1, #ffffff);
+    color: #1b2b2b;
+  }
+
+  .card {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 50px;
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    border: 1px solid rgba(200,255,220,0.5);
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #22b573, #5ae08f);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 20px;
+  }
+
+  .profile-photo {
+    display: block;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 10px auto 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  }
+
+  .section {
+    background: #effff5;
+    padding: 22px 25px;
+    border-radius: 15px;
+    border-left: 6px solid #22b573;
+    margin-bottom: 25px;
+  }
+
+  .section h2 {
+    color: #1c8d5a;
+    margin-top: 0;
+    font-size: 22px;
+  }
+
+  p {
+    margin: 6px 0;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .resume-btn {
+    display: block;
+    width: 220px;
+    margin: 30px auto 0;
+    padding: 14px 0;
+    background: linear-gradient(90deg, #22b573, #3edb88);
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.25s ease;
+  }
+
+  .resume-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+</style>
+</head>
+
+<body>
+  <div class="card">
+
+    <h1>My Profile</h1>
+
+    <img src="Abhi.jpg" alt="My Photo" class="profile-photo">
+
+    <div class="section">
+      <h2>About Me</h2>
+      <p><strong>Name:</strong> Abhishek P Potadar</p>
+      <p><strong>USN:</strong> 2MM23CS003</p>
+      <p><strong>Semester:</strong> 5th Sem</p>
+      <p><strong>Course:</strong> B.E. Computer Science and Engineering</p>
+      <p><strong>College:</strong> Maratha Mandal Engineering College</p>
+    </div>
+
+    <button class="resume-btn" onclick="location.href='resume.html'">
+      View Resume
+    </button>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Premium Resume - Abhishek Prakash Potadar</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 40px;
+    background: linear-gradient(135deg, #e8fdf1, #ffffff);
+    font-family: 'Inter', sans-serif;
+    color: #1d2c2a;
+  }
+
+  .resume-card {
+    max-width: 880px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.88);
+    padding: 55px 65px;
+    border-radius: 22px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(200,255,220,0.5);
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+
+  .header h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+    background: linear-gradient(90deg, #0a8f64, #3dd987);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 800;
+  }
+
+  .contact {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.6;
+  }
+
+  .section-title {
+    margin-top: 35px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0a8f64;
+    border-bottom: 3px solid #14b47a;
+    padding-bottom: 6px;
+  }
+
+  .glow-box {
+    background: #effff5;
+    border-left: 6px solid #14b47a;
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-top: 10px;
+    line-height: 1.65;
+  }
+
+  ul {
+    padding-left: 20px;
+    margin-top: 10px;
+  }
+
+  p {
+    margin-top: 10px;
+    line-height: 1.7;
+  }
+
+  .buttons {
+    text-align: center;
+    margin-top: 35px;
+  }
+
+  .btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #0a8f64, #3dd987);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    transition: .3s ease;
+  }
+
+  .btn:hover {
+    transform: scale(1.06);
+    opacity: 0.92;
+  }
+</style>
+</head>
+
+<body>
+  <div class="resume-card">
+
+    <div class="header">
+      <h1>Abhishek Prakash Potadar</h1>
+      <div class="contact">
+        Belgaum, Karnataka – 580010 <br>
+        📞 9148629747 • ✉️ potadarabhishek849@gmail.com <br>
+        🔗 linkedin.com/in/abhishek-potadar-51a38939a
+      </div>
+    </div>
+
+    <div class="section-title">Career Objective</div>
+    <p class="glow-box">
+      Motivated computer science student seeking opportunities to apply technical skills, contribute to real-world projects, 
+      and grow within a professional environment. Passionate about problem-solving, learning, and creating impactful solutions.
+    </p>
+
+    <div class="section-title">Education</div>
+    <ul>
+      <li><strong>Bachelor of Engineering (B.E.)</strong> — Computer Science & Engineering</li>
+      <li>Maratha Mandal Engineering College, Belgaum</li>
+      <li>Visvesvaraya Technological University (VTU)</li>
+      <li><em>Expected Graduation: 2027</em></li>
+    </ul>
+
+    <div class="section-title">Skills</div>
+    <ul>
+      <li>Programming: Python, Java</li>
+      <li>AI Tools & Automation</li>
+      <li>Data Structures & Algorithms (Java)</li>
+      <li>Communication Skills</li>
+      <li>Aptitude & Logical Problem-Solving</li>
+    </ul>
+
+    <div class="section-title">Certifications & Workshops</div>
+    <ul>
+      <li>Placement Guidance Program – Workshop</li>
+      <li>AI Tools Webinar – Be10x</li>
+    </ul>
+
+    <div class="section-title">Projects</div>
+    <ul>
+      <li>Online Programming and Coding Platform</li>
+    </ul>
+
+    <div class="section-title">Extracurricular Activities</div>
+    <ul>
+      <li>Participated in AI workshops & webinars</li>
+      <li>Self-learning through online tech platforms</li>
+    </ul>
+
+    <div class="section-title">Declaration</div>
+    <p class="glow-box">
+      I affirm that the information contained in this resume is true and accurate to the best of my knowledge, and 
+      I fully accept responsibility for the correctness of the details provided.
+      
+    </p>
+
+    <div class="buttons">
+      <a href="index.html" class="btn">⬅ Back to Homepage</a>
+      <a href="#" class="btn" id="downloadBtn">⬇ Download Resume</a>
+    </div>
+
+  </div>
+
+<script>
+document.getElementById("downloadBtn").addEventListener("click", function () {
+    const link = document.createElement("a");
+    link.href = "resume.html";
+    link.download = "Abhi_Resume.html";
+    link.click();
+});
+</script>
+
+</body>
+</html>
